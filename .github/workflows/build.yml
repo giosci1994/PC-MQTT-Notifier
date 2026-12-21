@@ -82,7 +82,7 @@ jobs:
           if ($code -ne 0) { exit 1 }
 
       - name: Compile Inno Setup Installer
-        uses: Minionguyjpro/Inno-Setup-Action@b8e8eb5936437c243592fda645c96dfc6488c275 # v1.2.2
+        uses: Minionguyjpro/Inno-Setup-Action@36e43b836ce2c78d21787b1f7183caf85c60ba05 # v1.3.0
         with:
           path: setup.iss
           options: /DMyAppVersion=${{ steps.version.outputs.version }}
